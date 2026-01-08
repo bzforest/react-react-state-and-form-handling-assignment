@@ -21,6 +21,8 @@ body {
   background-color: var(--muted-color-100);
 }
 
+
+
 .app-wrapper {
   display: flex;
   flex-direction: column;
@@ -30,7 +32,7 @@ body {
 
 .app-wrapper .app-title {
   font-size: 60px;
-  color: var(--primary-color);
+  color: bl;
   margin-bottom: 20px;
 }
 
@@ -94,8 +96,8 @@ input {
   outline: none;
   border: 5px solid var(--secondary-color);
   font-size: 30px;
-  color: var(--primary-color);
-  margin-left: 20px;
+  color: white;
+  margin-left: auto;
 }
 
 textarea {
@@ -104,7 +106,7 @@ textarea {
   outline: none;
   border: 5px solid var(--secondary-color);
   font-size: 30px;
-  color: var(--primary-color);
+  color: white;
   margin-left: 20px;
   padding: 20px;
 }
@@ -119,14 +121,22 @@ input::placeholder {
   color: var(--muted-color-200);
 }
 
-.input-container {
-  margin-bottom: 10px;
+.input-container p {
+  margin-left: 10px;
+  margin-top: 20px;
+  background-color: #8b1a1a;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 10px;
+  width: fit-content;
+  font-size: 18px;
 }
 
 label {
   display: flex;
   align-items: center;
   font-size: 40px;
+  color: black;
 }
 
 .post-form {
@@ -137,6 +147,7 @@ label {
 
 form h1 {
   margin-bottom: 20px;
+  color: black;
 }
 
 .form-actions {
@@ -152,7 +163,7 @@ button {
   border-radius: 30px;
   padding: 20px;
   width: 256px;
-  color: white;
+  color: black;
   font-size: 30px;
   outline: none;
   border: 5px solid var(--secondary-color);
